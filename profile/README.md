@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/open0dev/open0/main/docs/brand/logo.png" width="110" alt="Open0 logo: a glass ring with a mint bead">
-
-## Open0
-
-**Open access. Zero exposure.**
+<img src="banner.jpg" width="100%" alt="Open0: Open access. Zero exposure.">
 
 Your Macs' screens and terminals on your iPhone, iPad and other Macs, over Tailscale or the built-in Tailcat.
 No VNC, no port forwarding, nothing exposed to the internet.
